@@ -28,8 +28,8 @@ Rules (who said them):
 import datetime as dt
 import re
 
-CHANGE = False
-VERSION = "1.0.0"
+CHANGE = True
+VERSION = "1.1.0"
 SIGN = "The Larkspur Pantry team"
 ACCOUNTS, OFFICE = "accounts", "office-orders"
 BIG = 30000  # minor units: EUR 300.00 or more needs Aoife (R5)
